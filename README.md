@@ -1,5 +1,7 @@
 # Wiki - monorepo
 
+[![CI](https://github.com/GabrielMorais99/react-dotnet/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielMorais99/react-dotnet/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Aplicação de wiki técnica para consultar documentação de C#/.NET, React, arquitetura, mensageria, observabilidade, cloud, segurança, dados e engenharia sênior.
 
 A SPA consome a API e apresenta categorias de documentação, índice de páginas, artigos conceituais, links oficiais, páginas relacionadas, mapas de conhecimento e notas locais de consulta. O objetivo é consulta rápida e documentação de referência, não um roteiro sequencial de estudo.
